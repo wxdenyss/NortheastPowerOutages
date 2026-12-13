@@ -358,3 +358,4 @@
 2026-12-13T06:45:18Z	PPL	GET https://omap.prod.pplweb.com/OMAP/api/Omap/Outage/Tabular failed: Remote end closed connection without response
 2026-12-13T06:45:18Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
 2026-12-13T07:00:22Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
+2026-12-13T07:15:16Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
