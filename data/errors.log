@@ -834,3 +834,19 @@
 2026-12-17T23:00:26Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
 2026-12-17T23:15:35Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
 2026-12-17T23:30:48Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
+2026-12-17T23:45:26Z	PSEG	GET https://kubra.io/stormcenter/api/v1/stormcenters/79d82478-c10a-4956-a045-89de3cda618c/views/bdb7f5be-1c1a-46fa-862e-ebdf21851d2e/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	JCPL	GET https://kubra.io/stormcenter/api/v1/stormcenters/6c715f0e-bbec-465f-98cc-0b81623744be/views/fcd7c23d-de37-4471-8ca3-37c3260f94fa/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	ACE	GET https://kubra.io/stormcenter/api/v1/stormcenters/4b4c1b8f-d2fe-4d2a-877d-a704f764db98/views/f9accd4d-75d9-4e7a-ad5b-d81abd62b2ed/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	PECO	GET https://kubra.io/stormcenter/api/v1/stormcenters/39e6d9f3-fdea-4539-848f-b8631945da6f/views/789577bd-d2c6-42b8-af4b-b51ae6f52b6c/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	FE-PA	GET https://kubra.io/stormcenter/api/v1/stormcenters/6c715f0e-bbec-465f-98cc-0b81623744be/views/8587e451-e258-4692-b5e8-28010506d51a/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	BGE	GET https://kubra.io/stormcenter/api/v1/stormcenters/3db5fd35-4a88-465f-8985-8db3eb760b61/views/1b43510f-b947-437b-9879-c0bd8f6d7816/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	PEPCO	GET https://kubra.io/stormcenter/api/v1/stormcenters/bac68083-1c42-44ee-bb3c-6d1c1c026f52/views/8300abbf-e4dc-4d99-8453-821fd49e2e32/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	DPL	GET https://kubra.io/stormcenter/api/v1/stormcenters/b3e5379d-7d75-4ea0-a978-b42bab577210/views/a28ec240-54f7-4799-9440-6806d7f2da21/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	FE-MD	GET https://kubra.io/stormcenter/api/v1/stormcenters/6c715f0e-bbec-465f-98cc-0b81623744be/views/5ed3ddf1-3a6f-4cfd-8957-eba54b5baaad/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	NGRID-NY	GET https://kubra.io/stormcenter/api/v1/stormcenters/9cb2e5b7-d321-4575-a552-4ae7078cbc31/views/1b69b604-7588-4753-8591-9f135a962a2f/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	PSEGLI	GET https://kubra.io/stormcenter/api/v1/stormcenters/48006d55-45bb-40a4-99a6-1289326f0d0d/views/fb50e444-70e5-4b69-b868-28463b5dbd19/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	CHGE	GET https://kubra.io/stormcenter/api/v1/stormcenters/d19170d4-3357-4f67-bc30-e88f85fc85c8/views/7e22d4b2-8c3d-4625-adc1-ffcdd2944de0/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	NGRID-MA	GET https://kubra.io/stormcenter/api/v1/stormcenters/9cb2e5b7-d321-4575-a552-4ae7078cbc31/views/ec79df5b-2c54-4fb9-a86a-b20775678236/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
+2026-12-17T23:45:26Z	DOMINION	GET https://kubra.io/stormcenter/api/v1/stormcenters/9c691bb6-767e-4532-b00e-286ac9adc223/views/38b5394c-8bca-4dfd-ac59-b321615446bd/currentState?preview=false failed: HTTP Error 403: Forbidden
+2026-12-17T23:45:26Z	VERSANT	GET https://kubra.io/stormcenter/api/v1/stormcenters/6abd095a-98f2-40a2-bb75-d51133d0c2c8/views/05bfafbb-0ad1-4ff1-8287-d32fd1ed7fce/currentState?preview=false failed: HTTP Error 403: Forbidden
