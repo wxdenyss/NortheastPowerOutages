@@ -1697,3 +1697,4 @@
 2026-12-26T10:00:31Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
 2026-12-26T10:15:27Z	PPL	GET https://omap.prod.pplweb.com/OMAP/api/Omap/Outage/Tabular failed: <urlopen error timed out>
 2026-12-26T10:15:27Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
+2026-12-26T10:30:30Z	RIE	GET https://outagemap.rienergy.com/OMAP/api/Omap/Outage/Tabular failed: Expecting value: line 1 column 1 (char 0)
